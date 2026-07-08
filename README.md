@@ -1,3 +1,4 @@
+
 # HCP CRM — Log Interaction Screen (AI-first)
 
 An AI-first "Log HCP Interaction" screen for a pharma CRM. A field rep can log
@@ -146,3 +147,6 @@ per-request in `backend/app/agent/graph.py`.
   as an audit trail of what was said.
 - CORS is open to `localhost:5173`/`3000` for local dev only — restrict
   `CORS_ORIGINS` before deploying anywhere real.
+
+# HCP-CRM-
+
